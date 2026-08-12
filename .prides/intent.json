@@ -1,0 +1,8 @@
+{
+  "name": "pi-brandly-dashboard-wiring",
+  "purpose": "Replace all mock data in the Brandly dashboard with real extension data, wire action buttons, and make the dashboard fully production-ready",
+  "stack": "React, Vite, Bun, TypeScript",
+  "repository": "github.com/Dream-Pixels-Forge/pi-brandly",
+  "createdAt": "2026-08-09T15:52:46.848Z",
+  "methodology": "PRIDES"
+}
